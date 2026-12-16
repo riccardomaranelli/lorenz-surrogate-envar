@@ -1,0 +1,2 @@
+# x y z  (state after a T=40 uncontrolled spin-up from (1,1,1), rho=28)
+-8.2335853119490887e-01 2.4119254781345287e-01 2.0790043277747902e+01
